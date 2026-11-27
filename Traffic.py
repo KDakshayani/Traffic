@@ -1,11 +1,11 @@
 import sys
 
 def calculate_fine(violation):
-    if violation == "No Helmet":
+    if violation == "No_Helmet":
         return 500
-    elif violation == "Signal Jumping":
+    elif violation == "Signal_Jumping":
         return 1000
-    elif violation == "Over Speeding":
+    elif violation == "Over_Speeding":
         return 1500
     else:
         return 0
